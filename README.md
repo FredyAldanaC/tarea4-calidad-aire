@@ -25,7 +25,8 @@ Este tablero permite explorar de forma visual e intuitiva el comportamiento de d
 1. Clonar o descargar este repositorio en su equipo.
 2. Instalar las dependencias ejecutando en la terminal:
    ```bash
-   pip install -r requirements.txt```
+   pip install -r requirements.txt
+   ```
 
 ## Autor
 **Estudiante:** Fredy Geovanni Aldana Castro
