@@ -5,10 +5,10 @@ Aplicación web interactiva desarrollada en **Streamlit** para comunicar los res
 Este tablero permite explorar de forma visual e intuitiva el comportamiento de distintos contaminantes atmosféricos por departamento, municipio, tipo de estación y período anual, facilitando la interpretación de los datos para tomadores de decisiones y público general.
 
 ## Enlace al Dashboard Publicado
-* **Aplicación en vivo (Streamlit Community Cloud):** `[https://tarea4-calidad-aire.streamlit.app/](https://tarea4-calidad-aire.streamlit.app/)`
+* **Aplicación en vivo (Streamlit Community Cloud):** [Abrir Dashboard Interactivo](https://tarea4-calidad-aire.streamlit.app/)
 
 ## Vista Previa del Dashboard
-[https://github.com/FredyAldanaC/tarea4-calidad-aire](https://github.com/FredyAldanaC/tarea4-calidad-aire)
+![Captura del Dashboard](captura_dashboard.png)
 
 ## Hallazgos Principales
 * **Concentración territorial:** La mayor densidad de estaciones y los promedios más altos de material particulado se ubican en la región Andina y en grandes centros urbanos, mientras varios departamentos periféricos presentan monitoreo intermitente.
